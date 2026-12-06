@@ -20,5 +20,5 @@ p::first-line{
 span::selection{
     background-color:yellow;
     color:color:azure;
-    font-size:40px;
+    font-size:40px; 
 }
